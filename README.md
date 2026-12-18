@@ -4,7 +4,7 @@ Head of Product at a payment service provider. I take applied AI in payments fro
 
 ### What I build
 
-- **A personal AI agent.** It has my knowledge base, its own mailbox and calendar, and a real browser. It books parking, orders food and pays online from a card with a spending cap I set. It asks me before it submits an order.
+- **A personal AI agent.** It has my knowledge base, its own mailbox and calendar, and a real browser. It books parking, orders food and pays online from a card with a spending cap I set.
 - **[AI Tutor](https://github.com/Marid5/ai-tutor).** An open-source spaced-repetition app. Your coding agent writes the cards from your notes, a validator rejects bad ones, and the server grades every answer.
 - **[Audio Transcriber](https://github.com/Marid5/audio-transcriber-local).** A desktop app that transcribes audio on your own machine, so your recordings never leave it. It runs Whisper on the Apple GPU, labels speakers and records your mic together with the call audio.
 
