@@ -21,6 +21,7 @@ I write on LinkedIn about building with AI agents:
 - [How do AI agents work with the web?](https://lnkd.in/p/dShDHubC): three ways an agent uses the web, and what each one costs.
 - [Bots knocked on my server 35,000 times](https://lnkd.in/p/dbGC_E4a): what a security review of a vibe-coded server found.
 - [Finding your unknowns](https://lnkd.in/p/dqkfPbM6): what to tell an agent before it starts guessing.
+- [Do not hammer nails with a microscope](https://lnkd.in/p/dbNUznPV): how to choose the model and the effort level for a task.
 - [Turn your coding agent into a proper tutor](https://lnkd.in/p/dFk3QSep): why I open-sourced AI Tutor.
 
 ### Contact
